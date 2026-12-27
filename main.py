@@ -1,16 +1,13 @@
 import os
 
-LINE = (
-    "Forgot it again: past me saved it in a note titled 'DO NOT FORGET,' "
-    "buried under 214 identical notes and a March grocery list."
+# Revised: the pharmacy rhyme had no punchline. A reset count plus a
+# vivid, specific moment (numb in the dentist's chair) gives the excuse
+# a believable personal detail and a payoff inside one line.
+line = (
+    "Third reset this month — last time I changed it in the dentist's "
+    "chair, numb from the eyebrows down, and chose pure gibberish."
 )
 
-
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-
-
-if __name__ == "__main__":
-    main()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(line + "\n")
